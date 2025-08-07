@@ -70,8 +70,9 @@ header .header-container {
 }
 
 .item3 p {
-    font-size: 15px;
+    font-size: 12px;
     margin-left: 10px;
+    
     
 }
 
@@ -134,9 +135,9 @@ footer .footer-container {
     justify-content: space-around;
     margin: auto;
     font-family: "Montserrat", sans-serif;
-    align-items: center;
-    font-size: 15px;
-   
+    align-items: start;
+    font-size: 14px;
+    margin-top: 20px;
 }
 
 .box-1 {
